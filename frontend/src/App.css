@@ -1,0 +1,187 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f7f6fc;
+  color: #292044;
+}
+
+.app {
+  min-height: 100vh;
+}
+
+.navbar {
+  height: 85px;
+  padding: 0 9%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+}
+
+.logo {
+  color: #6c4ce3;
+  font-size: 27px;
+  font-weight: bold;
+}
+
+.login-btn {
+  padding: 11px 28px;
+  border: 1px solid #6c4ce3;
+  border-radius: 25px;
+  background: white;
+  color: #6c4ce3;
+  cursor: pointer;
+}
+
+.hero {
+  min-height: calc(100vh - 85px);
+  padding: 70px 9%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+}
+
+.hero-content {
+  max-width: 580px;
+}
+
+.tagline {
+  color: #6c4ce3;
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.hero h1 {
+  font-size: 65px;
+  line-height: 1.15;
+  margin: 22px 0;
+}
+
+.hero h1 span {
+  color: #6c4ce3;
+}
+
+.hero-content p {
+  color: #777187;
+  font-size: 17px;
+  line-height: 1.8;
+  max-width: 480px;
+}
+
+.start-btn {
+  margin-top: 30px;
+  padding: 16px 32px;
+  border: none;
+  border-radius: 9px;
+  background: #6c4ce3;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.start-btn:hover {
+  background: #5435c5;
+}
+
+.features {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 17px;
+  margin-top: 35px;
+  color: #625b73;
+  font-size: 13px;
+}
+
+.hero-visual {
+  position: relative;
+  width: 390px;
+  height: 350px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #e9e3ff;
+  border-radius: 35px;
+}
+
+.study-card {
+  width: 280px;
+  padding: 30px;
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 15px 40px #29204418;
+}
+
+.card-icon {
+  font-size: 40px;
+  margin-bottom: 15px;
+}
+
+.study-card h3 {
+  margin-bottom: 10px;
+}
+
+.study-card p,
+.study-card span {
+  color: #898397;
+  font-size: 13px;
+}
+
+.progress {
+  height: 9px;
+  background: #eeeaf8;
+  border-radius: 10px;
+  margin: 25px 0 12px;
+}
+
+.progress div {
+  width: 70%;
+  height: 100%;
+  background: #6c4ce3;
+  border-radius: 10px;
+}
+
+.floating-icon {
+  position: absolute;
+  top: 25px;
+  right: 20px;
+  background: white;
+  padding: 15px;
+  border-radius: 15px;
+  font-size: 25px;
+}
+
+.floating-icon.second {
+  top: auto;
+  right: auto;
+  bottom: 25px;
+  left: 15px;
+}
+
+@media (max-width: 800px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    padding: 50px 6%;
+  }
+
+  .hero h1 {
+    font-size: 45px;
+  }
+
+  .hero-visual {
+    width: 100%;
+    max-width: 390px;
+  }
+
+  .features {
+    justify-content: center;
+  }
+}
