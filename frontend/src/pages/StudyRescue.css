@@ -1,0 +1,217 @@
+
+.rescue-page {
+  min-height: 100vh;
+  background: #f7f6fc;
+  color: #292044;
+}
+
+.rescue-header {
+  height: 75px;
+  background: white;
+  padding: 0 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.04);
+}
+
+.rescue-logo {
+  color: #6c4ce3;
+  font-size: 25px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.back-dashboard {
+  color: #6c4ce3;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.rescue-container {
+  max-width: 850px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.rescue-heading {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.rescue-heading span {
+  color: #6c4ce3;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.rescue-heading h1 {
+  font-size: 36px;
+  margin: 15px 0;
+}
+
+.rescue-heading p {
+  color: #898397;
+  line-height: 1.7;
+}
+
+.rescue-form-card,
+.result-card {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(41,32,68,0.05);
+}
+
+.rescue-form-card h2,
+.rescue-results h2 {
+  margin-bottom: 25px;
+}
+
+.rescue-form-card form {
+  display: flex;
+  flex-direction: column;
+}
+
+.rescue-form-card label {
+  font-weight: bold;
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.rescue-form-card input,
+.rescue-form-card select {
+  padding: 13px;
+  border: 1px solid #ddd8e9;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  font-size: 14px;
+  background: white;
+}
+
+.rescue-form-card input:focus,
+.rescue-form-card select:focus {
+  outline: none;
+  border-color: #6c4ce3;
+}
+
+.analyze-button {
+  padding: 15px;
+  border: none;
+  border-radius: 8px;
+  background: #6c4ce3;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.analyze-button:hover {
+  background: #5435c5;
+}
+
+.rescue-results {
+  margin-top: 40px;
+}
+
+.result-card {
+  margin-bottom: 20px;
+}
+
+.result-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+
+.result-top h3 {
+  margin-bottom: 7px;
+}
+
+.result-top p,
+.result-details {
+  color: #898397;
+}
+
+.priority {
+  padding: 8px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+.priority.high {
+  color: #d13e3e;
+  background: #ffeded;
+}
+
+.priority.medium {
+  color: #a56b0b;
+  background: #fff4d9;
+}
+
+.priority.low {
+  color: #23834a;
+  background: #e7f8ed;
+}
+
+.result-details {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin: 22px 0;
+  font-size: 13px;
+}
+
+.recommendation {
+  background: #f3f0ff;
+  padding: 17px;
+  border-radius: 9px;
+}
+
+.recommendation strong {
+  color: #6c4ce3;
+}
+
+.recommendation p {
+  margin-top: 8px;
+  line-height: 1.6;
+  font-size: 14px;
+}
+
+@media (max-width: 600px) {
+  .rescue-heading h1 {
+    font-size: 27px;
+  }
+
+  .rescue-form-card,
+  .result-card {
+    padding: 20px;
+  }
+
+  .result-top {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+/* Fix input text visibility */
+.rescue-form-card input,
+.rescue-form-card select {
+  color: #292044 !important;
+  background-color: #ffffff !important;
+}
+
+/* Fix placeholder visibility */
+.rescue-form-card input::placeholder {
+  color: #898397 !important;
+  opacity: 1;
+}
+
+/* Fix dropdown options */
+.rescue-form-card select option {
+  color: #292044;
+  background-color: #ffffff;
+}
